@@ -1,0 +1,1 @@
+Soham Bhattacharya personal academic portfolio. Open index.html locally or deploy this folder to a static web host. Assets are stored in assets/.

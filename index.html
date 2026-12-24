@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Soham Bhattacharya — Design Verification Engineer and hardware accelerator researcher.">
+<title>Soham Bhattacharya | Hardware & AI Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090d12;--panel:#101720;--panel2:#131e29;--line:#253342;--text:#edf3f7;--muted:#9aabba;--cyan:#68e0d0;--blue:#8aaeff;--gold:#f1c879;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17293a 0,transparent 36%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.logo{font-weight:800;letter-spacing:-.05em;font-size:19px}.logo span{color:var(--cyan)}
+.navlinks{display:flex;gap:25px;color:var(--muted);font-size:12px;font-family:"DM Mono",monospace}.navlinks a:hover,.textlink:hover{color:var(--cyan)}
+.hero{padding:105px 0 82px;display:grid;grid-template-columns:1.45fr .55fr;gap:60px;align-items:center}
+.kicker,.eyebrow{font:11px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+h1{font-size:clamp(42px,6.7vw,76px);letter-spacing:-.075em;line-height:1.04;margin:18px 0 22px;max-width:760px}
+h1 em{font-style:normal;color:var(--cyan)}
+.lead{font-size:17px;color:#b8c6d1;max-width:700px;line-height:1.8}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;padding:12px 17px;border:1px solid var(--line);border-radius:5px;font-size:12px;font-weight:700;letter-spacing:.02em}
+.btn.primary{background:var(--cyan);color:#071311;border-color:var(--cyan)}.btn:hover{transform:translateY(-2px);transition:.2s}
+.hero-card{background:linear-gradient(145deg,#162633,#0d141c);border:1px solid var(--line);border-radius:9px;padding:25px;box-shadow:0 25px 70px #0005}
+.card-label{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.metric{font-size:34px;font-weight:800;letter-spacing:-.06em;margin-top:12px}.metric small{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0}
+.hero-card hr{border:0;border-top:1px solid var(--line);margin:20px 0}.meta{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:15px;margin:9px 0}
+section{padding:76px 0;border-top:1px solid #ffffff12}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px;gap:20px}
+h2{font-size:30px;letter-spacing:-.055em;margin:7px 0 0}.section-note{font-size:12px;color:var(--muted);max-width:360px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.tile{background:var(--panel);border:1px solid var(--line);padding:23px;border-radius:7px}
+.tile:hover{border-color:#68e0d077}.tile h3{font-size:17px;letter-spacing:-.03em;margin:8px 0}.tile p{font-size:13px;color:var(--muted);margin:0}
+.tagrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.tag{font:10px "DM Mono",monospace;border:1px solid #304352;color:#b9c9d4;padding:5px 8px;border-radius:3px}
+.timeline{display:grid;gap:0}.item{display:grid;grid-template-columns:180px 1fr;gap:30px;padding:23px 0;border-top:1px solid var(--line)}
+.date{font:11px "DM Mono",monospace;color:var(--cyan);padding-top:4px}.item h3{margin:0;font-size:17px}.item .sub{font-size:12px;color:var(--muted);margin:3px 0 10px}.item ul{padding-left:18px;margin:0;color:#bac7d1;font-size:13px}.item li{margin:5px 0}
+.project{position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #68e0d022;border-radius:50%;right:-65px;top:-65px;box-shadow:0 0 0 20px #68e0d009,0 0 0 40px #68e0d006}
+.project .num{font:11px "DM Mono",monospace;color:var(--cyan)}
+.education{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.edu{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.edu .year{font:11px "DM Mono",monospace;color:var(--cyan)}.edu h3{font-size:15px;margin:12px 0 4px}.edu p{font-size:12px;color:var(--muted);margin:0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--panel);padding:19px;border:1px solid var(--line);border-radius:6px}.skill h3{font:11px "DM Mono",monospace;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;margin:0 0 12px}.skill p{font-size:13px;color:#c1cdd6;margin:0}
+.publist{display:grid;gap:0}.pub{padding:17px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:34px 1fr;gap:12px}.pubno{font:11px "DM Mono",monospace;color:var(--cyan);padding-top:3px}.pub p{margin:0;font-size:13px;color:#c6d0d8}.pub strong{color:var(--text)}
+.awards{display:flex;flex-wrap:wrap;gap:10px}.award{border:1px solid var(--line);background:var(--panel);padding:11px 14px;border-radius:4px;font-size:12px;color:#c5d2dc}
+.contact{background:linear-gradient(120deg,#132832,#101720);border:1px solid #31505a;padding:38px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.contact h2{font-size:35px}.contact p{color:var(--muted);font-size:13px}
+footer{padding:28px 0;color:#718392;font:10px "DM Mono",monospace;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.navlinks{gap:12px;overflow:auto}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.hero{grid-template-columns:1fr;padding:72px 0 55px;gap:30px}.grid,.education,.skills{grid-template-columns:1fr}.item{grid-template-columns:1fr;gap:7px}.section-head{display:block}.section-note{margin-top:10px}.contact{display:block}.contact .btn{margin-top:12px}section{padding:56px 0}}
+
+.social-links{display:flex;flex-wrap:wrap;gap:17px;margin-top:23px}
+.social-links a{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.08em;border-bottom:1px solid #38505d;padding-bottom:4px}
+.social-links a:hover{color:var(--cyan);border-color:var(--cyan)}
+.portrait-wrap{position:relative;max-width:330px;justify-self:end}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:9px;border:1px solid #38505d;filter:saturate(.82);box-shadow:0 25px 65px #0008}
+.portrait-caption{position:absolute;bottom:15px;left:15px;background:#081018d9;border:1px solid #ffffff2a;padding:8px 11px;border-radius:3px;font:9px "DM Mono",monospace;letter-spacing:.1em;color:var(--cyan)}
+.music-intro{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:25px;background:linear-gradient(120deg,#14242b,#101720);border:1px solid var(--line);border-radius:7px;margin-bottom:18px}
+.music-intro h3{font-size:23px;letter-spacing:-.05em;margin:6px 0}.music-intro p{font-size:13px;color:var(--muted);max-width:680px;margin:0}
+.music-stats{display:flex;flex-direction:column;gap:6px;min-width:155px;font:9px "DM Mono",monospace;color:#b6c6d0;letter-spacing:.12em}
+.music-mark{font:44px Manrope;color:var(--cyan);line-height:1}
+.music-gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:12px}
+.music-photo{margin:0;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#101720}
+.music-photo.wide{grid-column:span 2}
+.music-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.82)}
+.music-photo:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.music-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;background:linear-gradient(transparent,#05090ddc);font:10px "DM Mono",monospace;color:#f2f6f8;letter-spacing:.08em}
+.tile{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.tile:hover{transform:translateY(-5px);box-shadow:0 15px 35px #0005}
+@media(max-width:760px){.portrait-wrap{justify-self:start;max-width:260px}.music-intro{display:block}.music-stats{margin-top:18px}.music-gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.music-photo.wide{grid-column:span 2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+.music-gallery img{width:100%;height:100%;object-fit:cover;display:block}.music-photo{overflow:hidden}.music-photo img{transition:transform .5s ease}.music-photo:hover img{transform:scale(1.035)}.portrait{object-fit:cover}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">SB<span>.</span></a><div class="navlinks">
+<a href="#research">RESEARCH</a><a href="#experience">EXPERIENCE</a><a href="#projects">PROJECTS</a><a href="#publications">PUBLICATIONS</a><a href="#music">MUSIC</a><a href="#contact">CONTACT</a>
+</div></nav>
+<header class="hero">
+<div><div class="kicker">Hardware Engineering · Computer Architecture · AI Acceleration · Music</div>
+<h1>Building hardware for <em>intelligent systems.</em></h1>
+<p class="lead">I’m Soham Bhattacharya — an engineer and researcher working across digital design, processor verification, RISC-V systems, and application-specific hardware acceleration. Outside the lab, music has always been part of my life: I have performed as a vocalist and enjoy the energy of live music.</p>
+<div class="actions"><a class="btn primary" href="mailto:sohambhattacharya36@gmail.com">GET IN TOUCH ↗</a><a class="btn" href="Soham-Bhattacharya-CV.pdf" download>DOWNLOAD CV ↓</a><a class="btn" href="#projects">EXPLORE PROJECTS</a></div>
+<div class="social-links">
+<a href="https://www.linkedin.com/in/soham-bhattacharya-026187143/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+<a href="https://github.com/BhattSoham" target="_blank" rel="noopener">GITHUB ↗</a>
+<a href="https://scholar.google.com/scholar?q=Soham+Bhattacharya+Rowan+University+hardware+accelerator" target="_blank" rel="noopener">GOOGLE SCHOLAR ↗</a>
+<a href="https://orcid.org/0000-0003-4853-9032" target="_blank" rel="noopener">ORCID ↗</a>
+</div></div>
+<div class="portrait-wrap"><img class="portrait" src="assets/soham-portrait.jpg" alt="Portrait of Soham Bhattacharya"><div class="portrait-caption">PHD STUDENT · RESEARCHER · VOCALIST</div></div>
+<aside class="hero-card"><div class="card-label">PROFILE SNAPSHOT</div><div class="metric">2 <small>Master’s degrees</small></div><hr>
+<div class="meta"><span>Current focus</span><strong>SoC & AI hardware</strong></div><div class="meta"><span>Research background</span><strong>Computer architecture</strong></div><div class="meta"><span>Publications listed</span><strong>10</strong></div><div class="meta"><span>Location</span><strong>Kolkata, India</strong></div></aside>
+</header>
+<section id="research"><div class="section-head"><div><div class="eyebrow">01 / RESEARCH INTERESTS</div><h2>Areas I work in</h2></div><p class="section-note">Connecting architecture-level ideas with practical RTL implementation, verification, and measurement.</p></div>
+<div class="grid">
+<article class="tile"><div class="eyebrow">01</div><h3>Computer Architecture & RISC-V</h3><p>Processor microarchitecture, RISC-V systems, CPU subsystems, and architectural evaluation across general-purpose and specialized compute.</p><div class="tagrow"><span class="tag">RISC-V</span><span class="tag">CPU Subsystems</span><span class="tag">Microarchitecture</span></div></article>
+<article class="tile"><div class="eyebrow">02</div><h3>Hardware Accelerators</h3><p>Design-space exploration and implementation of accelerators for numerical methods and machine-learning workloads.</p><div class="tagrow"><span class="tag">FPGA</span><span class="tag">CNN</span><span class="tag">Floating Point</span></div></article>
+<article class="tile"><div class="eyebrow">03</div><h3>RTL Design & Verification</h3><p>Digital design, C-based verification, subsystem integration, interrupt architectures, and functional debugging.</p><div class="tagrow"><span class="tag">SystemVerilog</span><span class="tag">SystemC</span><span class="tag">VCS</span></div></article>
+<article class="tile"><div class="eyebrow">04</div><h3>VLSI & Reversible Computing</h3><p>Reversible logic circuits, low-cost arithmetic architectures, and digital VLSI implementation and analysis.</p><div class="tagrow"><span class="tag">Reversible Logic</span><span class="tag">VLSI</span><span class="tag">Digital Design</span></div></article>
+</div></section>
+<section id="experience"><div class="section-head"><div><div class="eyebrow">02 / EXPERIENCE</div><h2>Engineering & research</h2></div></div>
+<div class="timeline">
+<div class="item"><div class="date">JAN 2027 — PRESENT</div><div><h3>Graduate Research Assistant · University of Maine</h3><div class="sub">Electrical and Computer Engineering Department · Orono, Maine, USA</div><ul><li>Graduate research assistantship supporting doctoral research in AI accelerator RTL development and hardware security.</li><li>Research focus: hardware design, accelerator architecture, and hardware security.</li></ul></div></div>
+<div class="item"><div class="date">JUN 2025 — DEC 2026</div><div><h3>Design and Verification Engineer · Chipsolve Technologies Pvt. Ltd.</h3><div class="sub">Client: Renesas Electronics · Hyderabad, India</div><ul><li>Led CPUSS RTL and modeling verification focused on ACLINT, ICU, and CLIC interrupt architecture, validating end-to-end interrupt generation and handling.</li><li>Developed and executed 80+ C-based test cases and regression suites; tracked functional coverage, design stability, and bug fixes.</li><li>Performed subsystem-level verification and debug across multiple IPs; initiated NPU functional verification and collaborated with global engineering teams.</li></ul></div></div>
+<div class="item"><div class="date">JAN 2022 — MAY 2024</div><div><h3>Graduate Research Fellow · Rowan University</h3><div class="sub">Glassboro, New Jersey, USA</div><ul><li>Designed equation-based hardware accelerators for solving ordinary differential equations and deployed designs on the Zynq-7000 ZC702 FPGA platform.</li><li>Explored accelerator design space across three floating-point formats; mentored students and research groups on VLSI projects.</li></ul></div></div>
+<div class="item"><div class="date">SEP 2023 — DEC 2023</div><div><h3>Graduate Teaching Fellow · Rowan University</h3><div class="sub">Glassboro, New Jersey, USA</div><ul><li>Assisted 25+ students in designing, debugging, and analyzing RISC-V processor hardware using Verilog, VHDL, Vivado, and Quartus Prime.</li></ul></div></div>
+<div class="item"><div class="date">SEP 2022 — MAY 2023</div><div><h3>Entrepreneurial Lead · National Science Foundation I-Corps</h3><div class="sub">Great Lakes, USA</div><ul><li>Conducted 15+ customer interviews and engaged 100+ professionals; contributed to programs receiving $3,000 regional and $50,000 national NSF I-Corps grants.</li></ul></div></div>
+<div class="item"><div class="date">MAR 2021 — MAY 2021</div><div><h3>VLSI Engineer · DXCORR Design Inc.</h3><div class="sub">Bangalore, India</div><ul><li>Generated physical designs for complex projects using Cadence Virtuoso, targeting 90 nm and 45 nm technology nodes.</li></ul></div></div>
+<div class="item"><div class="date">DEC 2018 — JAN 2019</div><div><h3>Embedded Systems & IoT Intern · Spatez Technology LLP</h3><div class="sub">Thrissur, India</div><ul><li>Worked on Arduino Uno / ATmega328P-based embedded and IoT projects involving LEDs, sensors, and automatic railway systems.</li></ul></div></div>
+</div></section>
+<section id="projects"><div class="section-head"><div><div class="eyebrow">03 / SELECTED PROJECTS</div><h2>From architecture to implementation</h2></div><p class="section-note">Selected work drawn from academic research, industry projects, and independent engineering.</p></div>
+<div class="grid">
+<article class="tile project"><div class="num">PROJECT / 2026</div><h3>CNN Acceleration & Architectural Benchmarking</h3><p>Implemented a CNN workload across Vortex GPGPU core configurations (4-, 8-, 16-, and 32-bit), a custom accelerator, and PicoRV32. The pipeline covers convolution, ReLU, dense layers, and softmax.</p><div class="tagrow"><span class="tag">Vortex GPGPU</span><span class="tag">PicoRV32</span><span class="tag">RTL</span><span class="tag">CNN</span></div></article>
+<article class="tile project"><div class="num">PROJECT / 2025</div><h3>Cheetah — CPU & NPU Subsystem Verification</h3><p>Verified a RISC-V CPU subsystem with focus on ACLINT, ICU, and CLIC; performed RTL analysis, C-based testing, regression execution, and subsystem integration debug.</p><div class="tagrow"><span class="tag">RISC-V</span><span class="tag">ACLINT</span><span class="tag">CLIC</span><span class="tag">NPU</span></div></article>
+<article class="tile project"><div class="num">PROJECT / 2024</div><h3>Runge–Kutta Hardware Accelerator</h3><p>Designed and analyzed RISC-V-based accelerator designs with floating-point units for second-, third-, and fourth-order Runge–Kutta ODE solvers; studied power and performance trade-offs.</p><div class="tagrow"><span class="tag">RISC-V</span><span class="tag">FPU</span><span class="tag">FPGA</span><span class="tag">ODE</span></div></article>
+<article class="tile project"><div class="num">PROJECT / 2023</div><h3>Euler & Modified Euler ODE Accelerator</h3><p>Built FPU-based accelerators using single-precision floating-point IP, performed power and timing analysis, and deployed designs on the Zynq ZC702 FPGA evaluation board.</p><div class="tagrow"><span class="tag">FPGA</span><span class="tag">Floating Point</span><span class="tag">Zynq-7000</span></div></article>
+<article class="tile project"><div class="num">PROJECT / 2023</div><h3>Optimized 4×4 Reversible Multiplier</h3><p>Proposed a low-cost multiplier using reversible logic gates, evaluating gate count, garbage outputs, constant inputs, and quantum cost; implemented RTL on Artix-7 FPGA.</p><div class="tagrow"><span class="tag">Reversible Logic</span><span class="tag">Artix-7</span><span class="tag">VHDL</span></div></article>
+<article class="tile project"><div class="num">PROJECT / 2018–2022</div><h3>Complex Reversible Combinational & Sequential Circuits</h3><p>Developed and analyzed adders, multiplexers, decoders, and parity generators using reversible gates, evaluating power and performance with VHDL and Verilog.</p><div class="tagrow"><span class="tag">VLSI</span><span class="tag">Verilog</span><span class="tag">VHDL</span></div></article>
+</div></section>
+<section id="education"><div class="section-head"><div><div class="eyebrow">04 / EDUCATION</div><h2>Academic background</h2></div></div>
+<div class="education">
+<div class="edu"><div class="year">JAN 2027 — PRESENT</div><h3>Ph.D. Student · Electrical and Computer Engineering</h3><p>University of Maine · Orono, Maine, USA<br>Department of Electrical and Computer Engineering</p></div>
+<div class="edu"><div class="year">2022 — 2024</div><h3>M.S. Electrical & Computer Engineering</h3><p>Rowan University · USA<br>Specialization: Computer Architecture<br>GPA: 3.807 / 4.00</p></div>
+<div class="edu"><div class="year">2018 — 2020</div><h3>M.Tech. VLSI</h3><p>Heritage Institute of Technology · Kolkata<br>GPA: 9.41 / 10.00<br>Bronze Medalist</p></div>
+<div class="edu"><div class="year">2014 — 2018</div><h3>B.Tech. Electronics & Communication Engineering</h3><p>Heritage Institute of Technology · Kolkata<br>GPA: 6.89 / 10.00</p></div>
+</div>
+</section>
+<section id="skills"><div class="section-head"><div><div class="eyebrow">05 / TOOLKIT</div><h2>Technical skills</h2></div></div>
+<div class="skills">
+<div class="skill"><h3>Hardware languages</h3><p>Verilog · SystemVerilog · VHDL · SystemC</p></div>
+<div class="skill"><h3>Programming</h3><p>C · C++ · TCL</p></div>
+<div class="skill"><h3>EDA & implementation</h3><p>Vivado · Xilinx ISE · Intel Quartus Prime · Cadence Virtuoso</p></div>
+<div class="skill"><h3>Verification & simulation</h3><p>Synopsys VCS · Vivado Simulator · ModelSim · Icarus Verilog · Spike</p></div>
+<div class="skill"><h3>Synthesis & debug</h3><p>Yosys · Vivado Synthesis · GTKWave</p></div>
+<div class="skill"><h3>Platforms</h3><p>Linux · Windows · Arduino · GitHub</p></div>
+</div></section>
+<section id="publications"><div class="section-head"><div><div class="eyebrow">06 / SCHOLARLY WORK</div><h2>Selected publications</h2></div><p class="section-note">Publication titles and bibliographic details are reproduced from the supplied résumé.</p></div>
+<div class="publist">
+<div class="pub"><div class="pubno">01</div><p><strong>An Optimized Low-Cost 4 × 4 Multiplier Circuit Design Using Reversible Logic Gates.</strong> Advanced Network Technologies and Intelligent Computing, Springer, 2023. DOI: 10.1007/978-3-031-28180-8_18.</p></div>
+<div class="pub"><div class="pubno">02</div><p><strong>Implementation of a Hardware Accelerator with FPU-Based Euler and Modified Euler Solver For an Ordinary Differential Equation.</strong> IEEE CSCI, 2023.</p></div>
+<div class="pub"><div class="pubno">03</div><p><strong>Design and Analysis of a Hardware Accelerator with FPU-Based Runge-Kutta Solvers.</strong> IEEE ICECCE, 2023. DOI: 10.1109/ICECCE61019.2023.10442325.</p></div>
+<div class="pub"><div class="pubno">04</div><p><strong>Design-Space Exploration of the Runge-Kutta Hardware Accelerator for Solving Ordinary Differential Equation.</strong> IEEE ICEACE, 2023. DOI: 10.1109/ICEACE60673.2023.10442673.</p></div>
+<div class="pub"><div class="pubno">05</div><p><strong>Electromagnetic Vibrational Energy Harvesters: A Review.</strong> Sensors, 2022, 22, 5555. DOI: 10.3390/s22155555.</p></div>
+<div class="pub"><div class="pubno">06</div><p><strong>A Comprehensive Survey of Domain-Specific Hardware Acceleration in Scientific Computing.</strong> arXiv preprint, 2024.</p></div>
+<div class="pub"><div class="pubno">07</div><p><strong>RISC-V Architecture based Hardware Accelerator for kNN.</strong> 5th International Conference on Circuits, Control, Communication and Computing (I4C), 2024. DOI: 10.1109/I4C62240.2024.10748481.</p></div>
+<div class="pub"><div class="pubno">08</div><p><strong>A Review on Reversible Computing and its Applications on Combinational Circuits.</strong> International Journal of Emerging Trends in Engineering Research, 2021.</p></div>
+<div class="pub"><div class="pubno">09</div><p><strong>Design of Complex Adders and Parity Generators Using Reversible Gates.</strong> IJLTEMAS, 2020.</p></div>
+<div class="pub"><div class="pubno">10</div><p><strong>Design of Multiplexers, Decoder and a Full Subtractor using Reversible Gates.</strong> IJLTEMAS, 2020.</p></div>
+</div></section>
+<section id="recognition"><div class="section-head"><div><div class="eyebrow">07 / RECOGNITION</div><h2>Honors & service</h2></div></div><div class="awards">
+<div class="award">MSCA Doctoral Network Fellow · 2025</div><div class="award">Rowan Graduate Research & Teaching Fellow</div><div class="award">Dean’s List · 2022 & 2024</div><div class="award">Bronze Medalist · M.Tech. VLSI</div><div class="award">InSc Young Researcher Award</div><div class="award">Reviewer · IEEE Access</div><div class="award">Reviewer · Journal of Supercomputing</div><div class="award">Reviewer · SN Computer Science</div><div class="award">IIP Editor Recognition · 2022</div><div class="award">IEEE-associated Expert Talk · Digital VLSI</div>
+</div></section>
+
+<section id="music"><div class="section-head"><div><div class="eyebrow">08 / BEYOND THE LAB</div><h2>Music is part of my story.</h2></div><p class="section-note">Alongside engineering and research, I’m passionate about music and have worked as a vocalist. These moments capture the stage, the studio, and the people behind the music.</p></div>
+<div class="music-intro"><div><div class="eyebrow">VOCALIST · LIVE PERFORMANCE</div><h3>From circuits to soundchecks.</h3><p>Music gives me a different kind of creative outlet — collaboration, expression, discipline, and the shared energy of performing live. I’ve been involved in vocal performance and band settings, including studio and stage experiences.</p></div><div class="music-stats"><span class="music-mark">♪</span><span>VOCALS</span><span>LIVE MUSIC</span><span>BAND COLLABORATION</span></div></div>
+<div class="music-gallery"><figure class="music-photo wide"><img src="assets/music-1.webp" alt="Blue-lit vocal performance" loading="lazy"><figcaption>Live vocals</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-2.jpg" alt="Sepia-toned live performance" loading="lazy"><figcaption>On stage</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-3.jpg" alt="Concert stage performance" loading="lazy"><figcaption>Live set</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-4.jpg" alt="Band portrait" loading="lazy"><figcaption>With the band</figcaption></figure>
+<figure class="music-photo wide"><img src="assets/music-5.jpg" alt="Recording studio session" loading="lazy"><figcaption>In the studio</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-6.jpg" alt="Green-lit live performance" loading="lazy"><figcaption>Stage moments</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-7.webp" alt="Close-up live vocal performance" loading="lazy"><figcaption>Behind the mic</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-8.webp" alt="Monochrome vocal portrait" loading="lazy"><figcaption>Vocalist</figcaption></figure>
+<figure class="music-photo wide"><img src="assets/music-9.jpg" alt="Bass performance on stage" loading="lazy"><figcaption>Band performance</figcaption></figure>
+<figure class="music-photo"><img src="assets/music-10.webp" alt="Live performance under green lights" loading="lazy"><figcaption>On stage</figcaption></figure></div></section>
+<section id="contact"><div class="contact"><div><div class="eyebrow">LET’S CONNECT</div><h2>Have a research idea<br>or a project in mind?</h2><p>For collaboration, research discussions, and engineering opportunities.</p><p><strong>sohambhattacharya36@gmail.com</strong></p></div><a class="btn primary" href="mailto:sohambhattacharya36@gmail.com">EMAIL SOHAM ↗</a></div></section>
+<footer><span>© 2026 SOHAM BHATTACHARYA</span><span>HARDWARE · ARCHITECTURE · ACCELERATION</span></footer>
+</div>
+</body></html>
